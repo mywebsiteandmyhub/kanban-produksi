@@ -13,7 +13,7 @@ export const auth = betterAuth({
   },
   trustedOrigins: [
     "http://localhost:3000",
-    "https://vercel.app",
-    "https://vercel.app",
-  ],
+    "https://*.vercel.app",
+    process.env.BETTER_AUTH_URL || "",
+  ].filter(Boolean),
 });
